@@ -1,0 +1,10 @@
+[
+    {
+        "id": 1739221200000,
+        "studentCode": "1001",
+        "organizerEmail": "3",
+        "token": "test-token-123",
+        "timestamp": "2026-02-10T22:00:00Z",
+        "confirmed": true
+    }
+]
